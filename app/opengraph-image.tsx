@@ -33,7 +33,8 @@ const EMBLEM_SRC = `data:image/svg+xml;base64,${Buffer.from(EMBLEM_SVG).toString
 
 const SEMIBOLD = 600 as const;
 const BOLD = 700 as const;
-const FONT_URL_PATTERN = /src: url\((.+?)\) format\('(opentype|truetype)'\)/;
+const FONT_URL_PATTERN =
+  /src: url\((?<url>.+?)\) format\('(?<format>opentype|truetype)'\)/u;
 
 // Google Fonts serves TrueType when the request has no browser user agent.
 async function loadOverpass(

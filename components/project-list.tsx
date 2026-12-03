@@ -3,13 +3,13 @@ import Image from "next/image";
 
 // Logos are white, single-color versions of each project's own mark,
 // derived from the project repositories.
-type Project = {
-  route: string;
-  name: string;
+interface Project {
+  description: string;
   href: string;
   logo: string;
-  description: string;
-};
+  name: string;
+  route: string;
+}
 
 const projects: Project[] = [
   {
