@@ -13,7 +13,7 @@
     "typecheck": "tsc --noEmit",
     "audit": "pnpm audit --audit-level=high",
     "knip": "knip",
-    "check": "pnpm lint && pnpm typecheck && pnpm audit && pnpm knip"
+    "check": "pnpm lint && pnpm typecheck && pnpm run audit && pnpm knip"
   },
   "dependencies": {
     "@base-ui/react": "^1.0.0",
