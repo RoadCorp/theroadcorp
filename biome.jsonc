@@ -11,7 +11,7 @@
     "useIgnoreFile": true
   },
   "files": {
-    "includes": ["!.claude", "!**/*.svg"]
+    "includes": ["!.claude", "!work", "!**/*.svg"]
   },
   "assist": {
     "actions": {
