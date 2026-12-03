@@ -82,7 +82,7 @@ export function ThemeMarkButton({
   useEffect(() => {
     setTheme(readTheme());
     const onThemeChange = (event: Event) => {
-      const detail = (event as CustomEvent<Theme>).detail;
+      const { detail } = event as CustomEvent<Theme>;
       setTheme(detail === "light" ? "light" : readTheme());
     };
     const onStorage = (event: StorageEvent) => {

@@ -1,11 +1,45 @@
 {
   "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
-  "extends": ["ultracite"],
-  "overrides": [
-    {
-      // Tailwind v4 directives (@theme, @custom-variant, @apply); Biome 2.2 can't parse them.
-      "includes": ["app/globals.css"],
-      "linter": { "rules": { "suspicious": { "noUnknownAtRules": "off" } } }
+  "extends": [
+    "ultracite/biome/core",
+    "ultracite/biome/next",
+    "ultracite/biome/react"
+  ],
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "includes": ["!.claude", "!**/*.svg"]
+  },
+  "assist": {
+    "actions": {
+      "source": {
+        "useSortedKeys": "off",
+        "useSortedPackageJson": "off",
+        "useSortedSelectionSet": "off",
+        "useSortedTypeFields": "off"
+      }
     }
-  ]
+  },
+  "linter": {
+    "rules": {
+      "suspicious": {
+        "noUnknownAtRules": "off",
+        "useBaseline": {
+          "level": "error",
+          "options": {
+            "allowAtRules": ["property"],
+            "allowProperties": ["text-wrap"],
+            "allowSelectors": ["selection", "marker", "view-transition"]
+          }
+        }
+      },
+      "performance": {
+        "noBarrelFile": "off",
+        "noJsxPropsBind": "off"
+      }
+    }
+  }
 }
