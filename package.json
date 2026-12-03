@@ -4,14 +4,14 @@
   "private": true,
   "packageManager": "pnpm@12.5.1",
   "scripts": {
-    "dev": "next dev --turbopack",
+    "dev": "next dev --turbopack --port 7001",
     "build": "next build --turbopack",
     "start": "next start",
     "lint": "biome check .",
-    "lint:changed": "sh scripts/lint-changed.sh",
     "lint:fix": "biome check --write .",
     "format": "biome format --write .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "check": "pnpm lint && pnpm typecheck"
   },
   "dependencies": {
     "@base-ui/react": "^1.0.0",

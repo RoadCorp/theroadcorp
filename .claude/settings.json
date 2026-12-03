@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$HOME/.claude/hooks/verify-gate.sh\" pnpm run lint:changed",
+            "command": "\"$HOME/.claude/hooks/verify-gate.sh\" pnpm run check",
             "timeout": 300
           }
         ]

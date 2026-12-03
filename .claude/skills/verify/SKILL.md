@@ -8,7 +8,7 @@ description: Prove a change to the RoadCorp website works by running it and look
 Done means evidence: report the commands you ran and what you observed. "It compiles" or "lint passes" is not proof the behaviour changed.
 
 ## 1. Run it
-- Start the dev server with the `roadcorp-dev` preview (`.claude/launch.json`, port 3200) and open `/`.
+- Start the dev server with `pnpm dev` (port `7001`) and open `/`.
 - Check the browser console and the server log for errors.
 
 ## 2. Check what the change touched
