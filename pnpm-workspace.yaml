@@ -6,9 +6,14 @@ allowBuilds:
   esbuild: true
   sharp: true
 
+# Security overrides for transitive deps (pnpm audit, 2026-12-03). Remove once upstreams catch up.
+overrides:
+  "baseline-browser-mapping@<2.11.0": "^2.11.0"
+  "source-map-js@<1.2.2": "^1.2.2"
+
 # next@16.5.0 published 2026-12-02T15:54Z (verified official Vercel release ahead of Dec 15 security line).
 minimumReleaseAgeExclude:
-  - next@16.5.0
+  - "next@16.5.0"
   - "@next/env@16.5.0"
   - "@next/swc-darwin-arm64@16.5.0"
   - "@next/swc-darwin-x64@16.5.0"
