@@ -1,55 +1,9 @@
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
+import { PROJECTS } from "@/lib/projects";
 
 // Logos are white, single-color versions of each project's own mark,
 // derived from the project repositories.
-interface Project {
-  description: string;
-  href: string;
-  logo: string;
-  name: string;
-  route: string;
-}
-
-const projects: Project[] = [
-  {
-    route: "01",
-    name: "AveNews",
-    logo: "/projects/avenews.png",
-    href: "https://www.avenews.am",
-    description: "News for the curious, in English and Armenian.",
-  },
-  {
-    route: "02",
-    name: "Baylus",
-    logo: "/projects/baylus.svg",
-    href: "https://www.baylus.am",
-    description: "A morning show with Rafa Lyóvson, in Armenian.",
-  },
-  {
-    route: "03",
-    name: "Bagaran",
-    logo: "/projects/bagaran.svg",
-    href: "https://www.bagaranagency.com",
-    description: "Websites, content and business systems.",
-  },
-  {
-    route: "04",
-    name: "Lyóvson.com",
-    logo: "/projects/lyovson.png",
-    href: "https://www.lyovson.com",
-    description: "Writing, projects and research by Rafa and Jess Lyóvson.",
-  },
-  {
-    route: "05",
-    name: "Concerned EU",
-    logo: "/projects/concernedeu.png",
-    href: "https://www.concernedeu.com",
-    description:
-      "A satirical press office: file any concern and get an official EU press release.",
-  },
-];
-
 const WWW = "www.";
 const ROUTE_PAD = 2;
 
@@ -59,7 +13,7 @@ function displayHost(href: string) {
 }
 
 export function ProjectList() {
-  const routeCount = String(projects.length).padStart(ROUTE_PAD, "0");
+  const routeCount = String(PROJECTS.length).padStart(ROUTE_PAD, "0");
 
   return (
     <section aria-labelledby="projects-heading" className="projects">
@@ -72,7 +26,7 @@ export function ProjectList() {
         </span>
       </div>
       <ul className="projects-list">
-        {projects.map((project) => (
+        {PROJECTS.map((project) => (
           <li key={project.href}>
             <a
               className="project"
