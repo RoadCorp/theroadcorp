@@ -1,10 +1,10 @@
 # RoadCorp instructions
 
-Use mise and pnpm with the committed versions ([mise.toml](mise.toml), [package.json](package.json)). [biome.jsonc](biome.jsonc) owns formatting and lint rules through its Ultracite preset. Follow the canonical RoadCorp standards in `RoadCorp/olympians` under `roadcorp/web-stack/` ([SPEC.md](../olympians/roadcorp/web-stack/SPEC.md), [DESIGN_SYSTEM.md](../olympians/roadcorp/web-stack/DESIGN_SYSTEM.md), [CODE_STYLE.md](../olympians/roadcorp/web-stack/CODE_STYLE.md)). Do not copy the preset's rule catalog into instruction files.
+Tool versions are pinned in [mise.toml](mise.toml) and [package.json](package.json). [biome.jsonc](biome.jsonc) owns formatting and lint rules through its Ultracite preset. Follow the canonical RoadCorp standards in `RoadCorp/olympians` under `roadcorp/web-stack/` ([SPEC.md](../olympians/roadcorp/web-stack/SPEC.md), [DESIGN_SYSTEM.md](../olympians/roadcorp/web-stack/DESIGN_SYSTEM.md), [CODE_STYLE.md](../olympians/roadcorp/web-stack/CODE_STYLE.md)). Do not copy the preset's rule catalog into instruction files.
 
-For website work, use `pnpm dev` (port `7001`); check code with `pnpm check` (`pnpm lint && pnpm typecheck && pnpm run audit && pnpm knip`) and qualify the completed application candidate with `pnpm build`. No test script is configured. Documentation-only edits need formatting and reference checks.
+For website work, use `pnpm dev` (port `7001`); check code with `pnpm check` (`pnpm lint && pnpm typecheck && pnpm run audit && pnpm knip`) and qualify the completed application candidate with `pnpm build`. No test script is configured.
 
-Olympus skills and operations tooling live in the private RoadCorp/olympians repository under `roadcorp/` (Hermes agents were retired fleet-wide on 2026-11-28), and the active plan and task tracker are in the RoadCorp Notion teamspace: inspect their specific contracts when changing them. Host roles: **Artemis** = production (Avenews + Bitcoin Edo), **Athena** = dev & workstation, **Apollo** = remote backups & external liveness. A local edit does not update a running agent or establish runtime health; verify the installed configuration and effects for any requested rollout. Preserve account identity, task ownership, privacy, and recovery behavior.
+The website and the fleet have separate release paths. Fleet tooling lives in `RoadCorp/olympians` under `roadcorp/`. Verify the installed configuration and effects for any requested rollout.
 
 ## Design
 
